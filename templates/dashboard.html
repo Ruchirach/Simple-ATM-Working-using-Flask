@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ATM Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='dashboard.css') }}">
+
+</head>
+<body>
+
+<table>
+    <tr>
+        <!-- Sidebar -->
+        
+
+        <td width="25%" valign="top">
+            <h3>Menu</h3>
+           
+
+            <a href="{{url_for('deposit')}}">Deposit</a>
+            <a href="{{url_for('withdraw')}}">Withdraw</a>
+            <a href="{{url_for('balance')}}">Check Balance</a>
+            <a href="{{url_for('statement')}}">Statements</a>
+            <a href="{{url_for('logout_account')}}">Logout</a>
+            <a href="{{url_for('delete_account')}}">Delete Account</a>
+        </td>
+
+        <!-- Main Content -->
+        <td valign="top">
+            <h1>Welcome {{user_name}}  </h1>
+            <p>to your dashboard</p>
+        </td>
+    </tr>
+</table>
+
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ATM Register</title>
+   <link rel="stylesheet" href="{{ url_for('static', filename='register.css') }}">
+</head>
+<body>
+  <center><h1>Register Page</h1>
+  <form  method="post">
+    <label>Username:</label>
+    <input type="text" name="username" required><br><br>
+
+    <label>Password:</label>
+    <input type="password" name="password" required><br><br>
+
+    <label>PIN Number:</label>
+    <input type="password" name="pinno" maxlength="4" required><br><br>
+
+    <label>Email:</label>
+    <input type="email" name="email" required><br><br>
+
+    <input type="submit" value="Register">
+   <a href="{{ url_for('login') }}" class="login-btn">Login</a>
+
+
+  </form>
+
+  
+</body>
+</html>

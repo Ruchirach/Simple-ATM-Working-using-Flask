@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Statement</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='statements.css') }}">
+</head>
+<body>
+   
+    <center><h2>Deposit</h2>
+    <table >
+        <tr>
+            
+            <th>Amount</th>
+            <th>Date / Time</th>
+        </tr>
+        {% for i in deposit_statementdata %}
+        <tr>
+          
+            <td>{{i[0]}}</td>
+            <td>{{i[1]}}</td>
+        </tr>
+        {% endfor %}
+    </table> 
+    </center>
+    
+<center><h2>Withdraw</h2>
+ <table >
+    <tr>
+        <th>Amount</th>
+        <th>Date / Time</th>
+    </tr>
+    {% for i in withdraw_statementdata %}
+    <tr>
+        <td>{{i[0]}}</td>
+        <td>{{i[1]}}</td>
+    </tr>
+    {% endfor %}
+ </table></center>
+</body>
+</html>
